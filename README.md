@@ -40,6 +40,13 @@ scoring for contact forms. No captcha, no third-party service, no stored data. B
 after a honeypot and a timing check let a bot straight through; sums weak signals instead
 of deciding on one. Zero dependencies, 29 tests.
 
+📌 **[watermark-scanner](https://github.com/izanllorensbach-dotcom/watermark-scanner)** —
+finds and removes watermarks in video, images, PDF, DOCX and text, including the invisible
+ones: zero-width characters, homoglyphs, Unicode tag characters and C2PA manifests. The hard
+part is not crying wolf, so every check ships with its negative control (an emoji built
+from ZWJ, genuinely Cyrillic text, a letterhead that repeats like a watermark). 27 checks,
+no sample files to download.
+
 *Most of my work lives in private client repositories. Happy to walk through any of it.*
 
 📫 [LinkedIn](https://linkedin.com/in/izan-llorens) · izanllorensbach@gmail.com ·
