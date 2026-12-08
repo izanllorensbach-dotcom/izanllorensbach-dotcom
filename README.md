@@ -49,5 +49,5 @@ no sample files to download.
 
 *Most of my work lives in private client repositories. Happy to walk through any of it.*
 
-📫 [LinkedIn](https://linkedin.com/in/izan-llorens) · izanllorensbach@gmail.com ·
+📫 [LinkedIn](https://linkedin.com/in/izan-llorens) · izan@llorensdigital.com ·
 Open to remote roles across the EU
